@@ -1,0 +1,9 @@
+# Local environment and editor files
+.env
+*.log
+.vscode/
+.idea/
+
+# Never commit Jenkins data or secrets: they live in the jenkins_home volume
+jenkins_home/
+secrets/
