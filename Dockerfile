@@ -1,4 +1,4 @@
-FROM jenkins/jenkins:lts-jdk21
+FROM jenkins/jenkins:2.580.3-lts-jdk21
 
 USER root
 # Docker CLI only, so that pipelines can build images through the host daemon.
